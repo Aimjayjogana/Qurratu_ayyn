@@ -4,74 +4,80 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fff5f8">
-<title>For Ruqayya ❤️</title>
+<meta name="theme-color" content="#fff1f6">
+
+<title>For Ummuhani ❤️ My Love</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --pink: #e83e78;
-  --rose: #ff91b1;
-  --deep: #50152f;
-  --cream: #fff8f7;
-  --gold: #d6ad70;
-  --ink: #63344a;
+  --pink:#ed4b83;
+  --rose:#ff9cbb;
+  --deep:#4b102c;
+  --cream:#fff7f9;
+  --gold:#d8b477;
+  --text:#71465a;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior:smooth; }
 
 body {
-  font-family: 'DM Sans', sans-serif;
-  background: var(--cream);
-  color: var(--ink);
-  overflow-x: hidden;
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  overflow-x:hidden;
 }
 
 h1,h2,h3 {
-  font-family: 'Playfair Display', serif;
+  font-family:'Playfair Display',serif;
 }
 
 .hearts {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 20;
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:20;
 }
 
 .heart {
-  position: absolute;
-  bottom: -35px;
-  animation: floatUp linear forwards;
-  opacity: .65;
+  position:absolute;
+  bottom:-35px;
+  animation:floatUp linear forwards;
+  opacity:.65;
 }
 
 @keyframes floatUp {
   to {
-    transform: translateY(-115vh) rotate(360deg);
-    opacity: 0;
+    transform:translateY(-115vh) rotate(360deg);
+    opacity:0;
   }
+}
+
+@keyframes rise {
+  from {opacity:0;transform:translateY(25px);}
+  to {opacity:1;transform:none;}
 }
 
 /* HERO */
 
 .hero {
-  min-height: 100vh;
-  min-height: 100svh;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  padding: 70px 20px;
-  position: relative;
-  overflow: hidden;
+  min-height:100vh;
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:65px 20px;
+  position:relative;
+  overflow:hidden;
   background:
     radial-gradient(circle at 8% 15%,#ffe0eb,transparent 32%),
     radial-gradient(circle at 92% 80%,#ffdce8,transparent 34%),
@@ -80,567 +86,450 @@ h1,h2,h3 {
 
 .hero:before,
 .hero:after {
-  content: "♡";
-  position: absolute;
-  color: #e83e7812;
-  font-size: clamp(180px,35vw,400px);
-  pointer-events: none;
+  content:"♡";
+  position:absolute;
+  color:#e83e7812;
+  font-size:clamp(180px,35vw,400px);
 }
 
 .hero:before {
-  top: -100px;
-  left: -100px;
+  top:-100px;
+  left:-100px;
 }
 
 .hero:after {
-  right: -100px;
-  bottom: -150px;
+  right:-100px;
+  bottom:-150px;
 }
 
 .hero-inner {
-  position: relative;
-  z-index: 1;
-  max-width: 720px;
-  animation: rise 1s ease both;
-}
-
-@keyframes rise {
-  from { opacity: 0; transform: translateY(25px); }
-  to { opacity: 1; transform: none; }
+  position:relative;
+  z-index:1;
+  max-width:720px;
+  animation:rise 1s ease both;
 }
 
 .photo-wrap {
-  width: clamp(190px,48vw,255px);
-  aspect-ratio: 1;
-  margin: 0 auto 32px;
-  position: relative;
+  width:clamp(190px,48vw,255px);
+  aspect-ratio:1;
+  margin:0 auto 32px;
+  position:relative;
 }
 
 .photo-wrap:before {
-  content: "";
-  position: absolute;
-  inset: -11px;
-  border: 2px solid var(--gold);
-  border-radius: 50%;
-  animation: spin 22s linear infinite;
+  content:"";
+  position:absolute;
+  inset:-11px;
+  border:2px solid var(--gold);
+  border-radius:50%;
+  animation:spin 22s linear infinite;
 }
 
 @keyframes spin {
-  to { transform: rotate(360deg); }
+  to {transform:rotate(360deg);}
 }
 
 .hero-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 35%;
-  border-radius: 50%;
-  border: 9px solid white;
-  box-shadow: 0 20px 55px #b73c6a35;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 35%;
+  border-radius:50%;
+  border:9px solid white;
+  box-shadow:0 20px 55px #b73c6a35;
 }
 
 .photo-tag {
-  position: absolute;
-  right: -25px;
-  bottom: 12px;
-  background: white;
-  color: var(--pink);
-  padding: 10px 15px;
-  border-radius: 30px;
-  font-size: 12px;
-  font-weight: 700;
-  box-shadow: 0 8px 25px #6a1c3a20;
+  position:absolute;
+  right:-25px;
+  bottom:12px;
+  background:white;
+  color:var(--pink);
+  padding:10px 15px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:700;
+  box-shadow:0 8px 25px #6a1c3a20;
 }
 
 .eyebrow {
-  font-size: 11px;
-  letter-spacing: 4px;
-  font-weight: 700;
-  color: var(--pink);
+  font-size:11px;
+  letter-spacing:4px;
+  font-weight:700;
+  color:var(--pink);
 }
 
 .hero h1 {
-  font-size: clamp(42px,8vw,76px);
-  line-height: 1.12;
-  color: var(--deep);
-  margin: 18px 0;
+  font-size:clamp(43px,8vw,76px);
+  line-height:1.12;
+  color:var(--deep);
+  margin:18px 0;
 }
 
 .hero h1 span {
-  color: var(--pink);
-  font-style: italic;
+  color:var(--pink);
+  font-style:italic;
 }
 
 .script {
-  font-family: 'Great Vibes', cursive;
-  color: var(--pink);
-  font-size: 38px;
+  font-family:'Great Vibes',cursive;
+  color:var(--pink);
+  font-size:40px;
 }
 
 .hero-copy {
-  max-width: 590px;
-  margin: 15px auto 0;
-  line-height: 1.9;
-  color: #80566b;
-  font-size: 15px;
+  max-width:590px;
+  margin:15px auto 0;
+  line-height:1.9;
+  color:#80566b;
+  font-size:15px;
 }
 
 .btn {
-  display: inline-block;
-  border: 0;
-  border-radius: 50px;
-  padding: 15px 30px;
-  background: linear-gradient(135deg,var(--pink),var(--rose));
-  color: white;
-  text-decoration: none;
-  font-weight: 700;
-  box-shadow: 0 12px 28px #e83e7840;
-  cursor: pointer;
-  transition: .25s;
+  display:inline-block;
+  border:0;
+  border-radius:50px;
+  padding:15px 30px;
+  background:linear-gradient(135deg,var(--pink),var(--rose));
+  color:white;
+  text-decoration:none;
+  font-weight:700;
+  box-shadow:0 12px 28px #e83e7840;
+  cursor:pointer;
+  transition:.25s;
 }
 
-.btn:hover {
-  transform: translateY(-4px);
-}
+.btn:hover {transform:translateY(-4px);}
 
-.hero .btn {
-  margin-top: 28px;
-}
+.hero .btn {margin-top:28px;}
 
-/* SECTIONS */
+/* GENERAL SECTIONS */
 
 section {
-  max-width: 920px;
-  margin: auto;
-  padding: 85px 20px;
-  position: relative;
+  max-width:920px;
+  margin:auto;
+  padding:85px 20px;
+  position:relative;
 }
 
 .heading {
-  text-align: center;
-  margin-bottom: 42px;
+  text-align:center;
+  margin-bottom:42px;
 }
 
 .heading small {
-  font-size: 10px;
-  letter-spacing: 4px;
-  color: var(--pink);
-  font-weight: 700;
+  font-size:10px;
+  letter-spacing:4px;
+  color:var(--pink);
+  font-weight:700;
 }
 
 .heading h2 {
-  font-size: clamp(30px,5vw,45px);
-  color: var(--deep);
-  margin: 12px 0;
+  font-size:clamp(30px,5vw,45px);
+  color:var(--deep);
+  margin:12px 0;
 }
 
 .heading p {
-  color: #987487;
-  line-height: 1.8;
+  color:#987487;
+  line-height:1.8;
 }
 
-/* STORY */
-
-.timeline {
-  max-width: 720px;
-  margin: auto;
-  position: relative;
+.reveal {
+  opacity:0;
+  transform:translateY(24px);
+  transition:.7s ease;
 }
 
-.timeline:before {
-  content: "";
-  position: absolute;
-  left: 20px;
-  top: 12px;
-  bottom: 12px;
-  width: 2px;
-  background: linear-gradient(var(--pink),#ffe0eb);
+.reveal.visible {
+  opacity:1;
+  transform:none;
 }
 
-.story {
-  position: relative;
-  margin: 0 0 22px 48px;
-  padding: 27px;
-  background: white;
-  border: 1px solid #f8dce6;
-  border-radius: 22px;
-  box-shadow: 0 12px 32px #74314b0c;
-  transition: .3s;
+/* OUR SPECIAL DATE */
+
+.date-card {
+  max-width:720px;
+  margin:auto;
+  text-align:center;
+  padding:50px 20px;
+  border-radius:28px;
+  background:linear-gradient(145deg,#fff,#ffe9f1);
+  border:1px solid #f5d4e0;
+  box-shadow:0 15px 40px #76334b12;
 }
 
-.story:hover {
-  transform: translateY(-4px);
+.date-card .calendar {
+  font-size:48px;
+  margin-bottom:15px;
 }
 
-.story:before {
-  content: "♥";
-  position: absolute;
-  left: -44px;
-  top: 27px;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  background: var(--pink);
-  color: white;
-  font-size: 13px;
+.date-card .date {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(35px,7vw,55px);
+  color:var(--pink);
+  margin:12px 0;
 }
 
-.chapter {
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: #c69aaa;
-  font-weight: 700;
+.date-card h3 {
+  color:var(--deep);
+  font-size:25px;
 }
 
-.story h3 {
-  font-size: 23px;
-  color: var(--pink);
-  margin: 10px 0;
+.date-card p {
+  line-height:1.9;
+  margin-top:15px;
+  font-size:14px;
 }
 
-.story p {
-  font-size: 14px;
-  line-height: 1.95;
-  color: #76566a;
+/* ROMANTIC MESSAGE */
+
+.message-card {
+  max-width:740px;
+  margin:auto;
+  padding:42px 30px;
+  border-radius:25px;
+  background:white;
+  border:1px solid #f7dce6;
+  box-shadow:0 15px 40px #76334b0c;
 }
 
-.story b {
-  color: var(--pink);
+.message-card h3 {
+  font-family:'Great Vibes',cursive;
+  font-size:43px;
+  font-weight:400;
+  color:var(--pink);
+  margin-bottom:20px;
 }
 
-/* QUOTE */
-
-.quote {
-  max-width: 720px;
-  margin: 55px auto 0;
-  padding: 48px 24px;
-  text-align: center;
-  border-radius: 28px;
-  color: white;
-  background:
-    radial-gradient(circle at top right,#ff9dbb,transparent 45%),
-    linear-gradient(135deg,#391025,#8e2450,#d93675);
-  box-shadow: 0 20px 50px #8b285033;
+.message-card p {
+  font-size:15px;
+  line-height:2;
+  margin-bottom:18px;
 }
 
-.quote .symbol {
-  font-size: 40px;
-  margin-bottom: 12px;
+.message-card b {color:var(--pink);}
+
+.message-card .signature {
+  text-align:right;
+  font-family:'Great Vibes',cursive;
+  font-size:34px;
+  color:var(--pink);
 }
 
-.quote h2 {
-  font-size: clamp(27px,5vw,38px);
-  margin-bottom: 15px;
-}
-
-.quote p {
-  font-size: 18px;
-  line-height: 2;
-  color: #ffe9f0;
-}
-
-/* PHOTO MEMORY */
+/* PHOTO */
 
 .memory-card {
-  max-width: 720px;
-  margin: auto;
-  background: white;
-  border: 1px solid #f6dce5;
-  border-radius: 26px;
-  padding: 18px;
-  box-shadow: 0 15px 45px #76334b12;
+  max-width:700px;
+  margin:auto;
+  padding:16px;
+  background:white;
+  border:1px solid #f6dce5;
+  border-radius:25px;
+  box-shadow:0 15px 45px #76334b12;
 }
 
 .memory-card img {
-  display: block;
-  width: 100%;
-  max-height: 580px;
-  object-fit: cover;
-  object-position: center 38%;
-  border-radius: 18px;
+  display:block;
+  width:100%;
+  max-height:580px;
+  object-fit:cover;
+  object-position:center 38%;
+  border-radius:18px;
 }
 
 .memory-caption {
-  text-align: center;
-  padding: 22px 12px 12px;
+  text-align:center;
+  padding:24px 12px 12px;
 }
 
 .memory-caption h3 {
-  font-family: 'Great Vibes', cursive;
-  font-size: 38px;
-  color: var(--pink);
-  font-weight: 400;
+  font-family:'Great Vibes',cursive;
+  font-size:40px;
+  color:var(--pink);
+  font-weight:400;
 }
 
 .memory-caption p {
-  font-size: 14px;
-  color: #8c6b7c;
-  line-height: 1.8;
-  margin-top: 6px;
+  font-size:14px;
+  line-height:1.8;
+  margin-top:8px;
 }
 
-/* LOVE GRID */
+/* THINGS I LOVE */
 
 .love-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 15px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
 }
 
 .love-item {
-  background: white;
-  border: 1px solid #f8dce6;
-  border-radius: 19px;
-  padding: 24px 10px;
-  text-align: center;
-  box-shadow: 0 10px 25px #74314b09;
-  transition: .25s;
+  background:white;
+  border:1px solid #f8dce6;
+  border-radius:19px;
+  padding:25px 10px;
+  text-align:center;
+  box-shadow:0 10px 25px #74314b09;
+  transition:.25s;
 }
 
-.love-item:hover {
-  transform: translateY(-5px);
-  border-color: #f1a9c0;
-}
+.love-item:hover {transform:translateY(-5px);}
 
 .love-item span {
-  display: block;
-  font-size: 30px;
-  margin-bottom: 9px;
+  display:block;
+  font-size:30px;
+  margin-bottom:9px;
 }
 
 .love-item strong {
-  font-size: 13px;
-  color: var(--deep);
+  font-size:13px;
+  color:var(--deep);
 }
 
 .love-line {
-  text-align: center;
-  font-family: 'Great Vibes', cursive;
-  font-size: 38px;
-  color: var(--pink);
-  line-height: 1.4;
-  margin-top: 32px;
+  text-align:center;
+  font-family:'Great Vibes',cursive;
+  font-size:39px;
+  color:var(--pink);
+  line-height:1.5;
+  margin-top:35px;
 }
 
 /* LOVE LETTER */
 
 .letter {
-  max-width: 700px;
-  margin: auto;
-  padding: 40px;
-  background: white;
-  border: 1px solid #f4dce5;
-  border-radius: 8px;
-  box-shadow: 0 15px 45px #76334b0d;
-  position: relative;
-}
-
-.letter:after {
-  content: "♡";
-  position: absolute;
-  right: 22px;
-  top: 10px;
-  font-size: 38px;
-  color: #ffd1df;
+  max-width:740px;
+  margin:auto;
+  padding:42px;
+  background:white;
+  border:1px solid #f4dce5;
+  border-radius:12px;
+  box-shadow:0 15px 45px #76334b0d;
 }
 
 .letter h3 {
-  font-family: 'Great Vibes', cursive;
-  font-size: 42px;
-  color: var(--pink);
-  font-weight: 400;
-  margin-bottom: 17px;
+  font-family:'Great Vibes',cursive;
+  font-size:43px;
+  color:var(--pink);
+  font-weight:400;
+  margin-bottom:20px;
 }
 
 .letter p {
-  font-size: 14px;
-  line-height: 2;
-  color: #76566a;
-  margin-bottom: 15px;
-}
-
-.letter .sign {
-  font-family: 'Great Vibes', cursive;
-  text-align: right;
-  font-size: 31px;
-  color: var(--pink);
+  font-size:14px;
+  line-height:2;
+  margin-bottom:18px;
 }
 
 /* FINAL QUESTION */
 
 .proposal {
-  max-width: 820px;
-  margin: 20px auto 0;
-  padding: 68px 24px;
-  text-align: center;
-  border-radius: 32px;
-  color: white;
-  position: relative;
-  overflow: hidden;
+  max-width:820px;
+  margin:20px auto 0;
+  padding:68px 24px;
+  text-align:center;
+  border-radius:32px;
+  color:white;
   background:
     radial-gradient(circle at 10% 0%,#e85b8e,transparent 42%),
     linear-gradient(145deg,#290819,#761c45,#d93675);
-  box-shadow: 0 25px 60px #8b285044;
-}
-
-.proposal:after {
-  content: "♡";
-  position: absolute;
-  right: -15px;
-  bottom: -110px;
-  font-size: 260px;
-  color: #ffffff0b;
-  pointer-events: none;
-}
-
-.proposal > * {
-  position: relative;
-  z-index: 1;
+  box-shadow:0 25px 60px #8b285044;
 }
 
 .proposal .question {
-  font-size: 10px;
-  letter-spacing: 4px;
-  color: #ffd6e3;
-  font-weight: 700;
+  font-size:10px;
+  letter-spacing:4px;
+  color:#ffd6e3;
+  font-weight:700;
 }
 
 .proposal h2 {
-  font-size: clamp(31px,6vw,52px);
-  line-height: 1.25;
-  margin: 23px 0;
+  font-size:clamp(31px,6vw,52px);
+  line-height:1.25;
+  margin:23px 0;
 }
 
 .proposal p {
-  line-height: 1.9;
-  color: #ffe6ef;
+  line-height:1.9;
+  color:#ffe6ef;
 }
 
 .buttons {
-  position: relative;
-  min-height: 78px;
-  margin-top: 25px;
+  position:relative;
+  min-height:80px;
+  margin-top:25px;
 }
 
 #yesBtn,#noBtn {
-  padding: 16px 30px;
-  border-radius: 50px;
-  border: none;
-  font-size: 16px;
-  font-weight: 700;
-  margin: 8px;
-  cursor: pointer;
-  display: inline-block;
+  padding:16px 30px;
+  border-radius:50px;
+  border:none;
+  font-size:16px;
+  font-weight:700;
+  margin:8px;
+  cursor:pointer;
 }
 
 #yesBtn {
-  background: white;
-  color: var(--pink);
-  box-shadow: 0 10px 25px #0002;
-  text-decoration: none;
-  transition: .25s;
-}
-
-#yesBtn:hover {
-  transform: translateY(-4px);
+  background:white;
+  color:var(--pink);
+  text-decoration:none;
+  display:inline-block;
+  box-shadow:0 10px 25px #0002;
 }
 
 #noBtn {
-  background: #ffffff20;
-  color: white;
-  border: 1px solid #ffffff70;
-  position: relative;
+  background:#ffffff20;
+  color:white;
+  border:1px solid #ffffff70;
+  position:relative;
 }
 
 #result {
-  display: none;
-  margin-top: 24px;
-  padding: 27px 18px;
-  border: 1px solid #ffffff45;
-  border-radius: 20px;
-  background: #ffffff18;
-  line-height: 1.9;
-  animation: rise .6s ease;
+  display:none;
+  margin-top:25px;
+  padding:25px;
+  background:#ffffff18;
+  border:1px solid #ffffff45;
+  border-radius:20px;
+  line-height:1.9;
 }
 
 /* FOOTER */
 
 footer {
-  text-align: center;
-  background: #fff0f5;
-  padding: 42px 20px;
-  color: #a4778c;
-  font-size: 13px;
-  line-height: 1.8;
+  text-align:center;
+  background:#fff0f5;
+  padding:42px 20px;
+  color:#a4778c;
+  font-size:13px;
+  line-height:1.8;
 }
 
 footer .footer-script {
-  font-family: 'Great Vibes', cursive;
-  color: var(--pink);
-  font-size: 35px;
-}
-
-/* SCROLL ANIMATION */
-
-.reveal {
-  opacity: 0;
-  transform: translateY(24px);
-  transition: opacity .7s ease,transform .7s ease;
-}
-
-.reveal.visible {
-  opacity: 1;
-  transform: none;
+  font-family:'Great Vibes',cursive;
+  color:var(--pink);
+  font-size:38px;
 }
 
 /* MOBILE */
 
 @media(max-width:600px) {
-  section { padding: 68px 17px; }
-
-  .story {
-    padding: 22px 18px;
-    margin-left: 43px;
-  }
-
-  .timeline:before { left: 16px; }
-
-  .story:before {
-    left: -42px;
-    width: 27px;
-    height: 27px;
-  }
-
-  .story h3 { font-size: 20px; }
-  .story p { font-size: 13px; }
-
-  .love-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  .letter { padding: 30px 22px; }
-  .memory-card { padding: 11px; }
-
-  .photo-tag {
-    right: -20px;
-    font-size: 10px;
-  }
+  section {padding:65px 17px;}
+  .love-grid {grid-template-columns:repeat(2,1fr);}
+  .letter {padding:30px 22px;}
+  .memory-card {padding:11px;}
+  .photo-tag {right:-20px;font-size:10px;}
 }
 
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after {
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-    transition-duration: .01ms !important;
+    animation:none !important;
+    transition:none !important;
+    scroll-behavior:auto !important;
   }
-
-  .reveal {
-    opacity: 1;
-    transform: none;
-  }
+  .reveal {opacity:1;transform:none;}
 }
 </style>
 </head>
@@ -652,163 +541,170 @@ footer .footer-script {
 <!-- HERO -->
 
 <header class="hero">
+
   <div class="hero-inner">
 
     <div class="photo-wrap">
       <img
         class="hero-photo"
-        src="images/ruqayya.jpg"
-        alt="Ruqayya"
+        src="images/ummuhani.jpg"
+        alt="Ummuhani"
       >
-      <span class="photo-tag">
-        ❤️ My Favourite Person
-      </span>
+      <span class="photo-tag">❤️ My Love</span>
     </div>
 
-    <p class="eyebrow">
-      A LITTLE SOMETHING, JUST FOR YOU
-    </p>
+    <p class="eyebrow">A WEBSITE MADE WITH ALL MY HEART</p>
 
     <h1>
-      To My Dearest<br>
-      <span>Ruqayya</span>
+      To My Beautiful<br>
+      <span>Ummuhani</span>
     </h1>
 
-    <p class="script">With all my heart...</p>
+    <p class="script">The love of my life...</p>
 
     <p class="hero-copy">
-      I didn't create this website just to show you
-      something beautiful. I created it because there
-      are feelings in my heart that words alone have
-      never been able to explain.
+      My dearest Ummuhani, I don't know how you managed
+      to find your way into my heart so deeply in such
+      a short time, but here you are, occupying a place
+      I never knew could belong to someone so beautifully.
+      This little website is for you, my love. ❤️
     </p>
 
-    <a class="btn" href="#story">
-      Discover Our Story ♡
+    <a href="#beginning" class="btn">
+      Open My Heart ♡
     </a>
 
   </div>
+
 </header>
 
-<!-- OUR STORY -->
+<!-- OUR SPECIAL BEGINNING -->
 
-<section id="story">
+<section id="beginning">
 
   <div class="heading reveal">
-    <small>EVERY LOVE HAS A BEGINNING</small>
-    <h2>Our Beautiful Story</h2>
+    <small>THE DAY OUR STORY BEGAN</small>
+    <h2>1st December 2026 ❤️</h2>
     <p>
-      And this is how my heart found its favourite person.
+      A date that will always have a special place in my heart.
     </p>
   </div>
 
-  <div class="timeline">
+  <div class="date-card reveal">
 
-    <article class="story reveal">
-      <div class="chapter">CHAPTER 01 — THE BEGINNING</div>
-      <h3>The First Time I Saw You</h3>
-      <p>
-        Ruqayya, before we ever spoke,
-        <b>I had already fallen in love with you.</b>
-        From the very first moment I saw you,
-        something in my heart changed.
-        I could not explain it then, and I still
-        cannot fully explain it now.
-        I only knew that you were different.
-        You were special.
-      </p>
-    </article>
+    <div class="calendar">💗</div>
 
-    <article class="story reveal">
-      <div class="chapter">CHAPTER 02 — THE PROGRAM</div>
-      <h3>I Was Guiding You</h3>
-      <p>
-        We were both students in the same program,
-        and I was guiding you through it.
-        Helping you was never a burden to me.
-        <b>Every reason to be close to you felt like a blessing.</b>
-        I looked forward to every question,
-        every conversation, and every moment we shared.
-      </p>
-    </article>
+    <h3>The Beginning of Something Beautiful</h3>
 
-    <article class="story reveal">
-      <div class="chapter">CHAPTER 03 — CLOSER</div>
-      <h3>We Started Sitting Together</h3>
-      <p>
-        Then we started sitting at the same place.
-        That simple place became my favourite place
-        in the world, because that was where I could
-        see your smile up close.
-        Your presence made ordinary days feel beautiful.
-      </p>
-    </article>
+    <div class="date">1st December</div>
 
-    <article class="story reveal">
-      <div class="chapter">CHAPTER 04 — A BEAUTIFUL DISCOVERY</div>
-      <h3>You Knew My Brothers</h3>
-      <p>
-        Later, we discovered that you knew some
-        of my brothers. It felt as if Allah had
-        already connected our lives before we even
-        realised it.
-        <b>It felt as if our story was already written.</b>
-      </p>
-    </article>
-
-    <article class="story reveal">
-      <div class="chapter">CHAPTER 05 — US</div>
-      <h3>Then We Started Talking So Much</h3>
-      <p>
-        From there, we started talking so much,
-        and I never got tired of it.
-        Your voice, your laughter, and your kindness
-        became the best part of my day.
-        Every conversation made me love you even more.
-      </p>
-    </article>
-
-  </div>
-
-  <div class="quote reveal">
-    <div class="symbol">♡</div>
-    <h2>And Today, Ruqayya...</h2>
     <p>
-      I can no longer hide it.<br>
-      Ruqayya, I love you.<br>
-      Since the beginning, until now,<br>
-      and Insha Allah, always.
+      We started dating on this beautiful day.
+      It may look like an ordinary date on the calendar,
+      but to me, it marks the beginning of something
+      incredibly special.
+
+      <br><br>
+
+      I don't know what the future holds, but I know
+      that I am genuinely happy that you became part
+      of my life.
     </p>
+
   </div>
 
 </section>
 
-<!-- HER PHOTOGRAPH -->
+<!-- A MESSAGE FROM MY HEART -->
 
 <section>
 
   <div class="heading reveal">
-    <small>A MOMENT TO REMEMBER</small>
-    <h2>Your Beautiful Picture</h2>
+    <small>WORDS I WANT YOU TO REMEMBER</small>
+    <h2>Something From My Heart</h2>
+  </div>
+
+  <div class="message-card reveal">
+
+    <h3>My Sweet Ummuhani,</h3>
+
     <p>
-      One photograph, because this is the one
-      I want to keep close to this story.
+      Sometimes, someone comes into your life unexpectedly
+      and changes the way you look at everything.
+      For me, that person is you.
+    </p>
+
+    <p>
+      We only started dating on <b>1st December</b>,
+      but honestly, it feels like my heart had been
+      waiting for someone like you.
+      You have already found your way into the deepest
+      part of my heart, and I cannot explain how beautiful
+      that feeling is.
+    </p>
+
+    <p>
+      I love the thought of you.
+      I love knowing that somewhere in this world
+      there is someone who makes my heart feel this way.
+      Even the simplest thought of you can put a smile
+      on my face.
+    </p>
+
+    <p>
+      I want you to know that you are not just someone
+      I am dating. You are someone I genuinely cherish.
+      Someone whose happiness matters to me.
+      Someone I want to understand better every day.
+    </p>
+
+    <p>
+      I may not always have the perfect words,
+      and I may not be perfect myself, but my feelings
+      for you are sincere.
+      I want to keep choosing you, appreciating you,
+      respecting you and making you feel loved.
+    </p>
+
+    <p>
+      <b>Ummuhani, you have become a beautiful part
+      of my heart, and I am grateful that our paths crossed.</b>
+    </p>
+
+    <div class="signature">
+      Yours, with love ❤️
+    </div>
+
+  </div>
+
+</section>
+
+<!-- HER PICTURE -->
+
+<section>
+
+  <div class="heading reveal">
+    <small>MY FAVOURITE VIEW</small>
+    <h2>Beautiful Inside and Out</h2>
+    <p>
+      If I could keep one beautiful moment close,
+      it would always remind me of you.
     </p>
   </div>
 
   <div class="memory-card reveal">
 
     <img
-      src="images/ruqayya.jpg"
-      alt="A favourite photograph of Ruqayya"
+      src="images/ummuhani.jpg"
+      alt="My beautiful Ummuhani"
       loading="lazy"
     >
 
     <div class="memory-caption">
-      <h3>Simply Beautiful, Ruqayya</h3>
+      <h3>My Beautiful Ummuhani</h3>
       <p>
-        Some pictures don't need a thousand words.
-        This one reminds me how special you are.
+        Your smile is beautiful, but the place
+        you hold in my heart is even more special.
       </p>
     </div>
 
@@ -816,22 +712,22 @@ footer .footer-script {
 
 </section>
 
-<!-- THINGS I LOVE -->
+<!-- WHAT I LOVE ABOUT HER -->
 
 <section>
 
   <div class="heading reveal">
-    <small>THERE IS SO MUCH TO LOVE</small>
-    <h2>What Makes You Special</h2>
+    <small>WHY YOU ARE SO SPECIAL</small>
+    <h2>Things I Adore About You</h2>
     <p>
-      Six little reminders of why you mean so much to me.
+      There are so many reasons, but here are just a few.
     </p>
   </div>
 
   <div class="love-grid">
 
     <div class="love-item reveal">
-      <span>😊</span>
+      <span>🥰</span>
       <strong>Your Smile</strong>
     </div>
 
@@ -842,7 +738,7 @@ footer .footer-script {
 
     <div class="love-item reveal">
       <span>🤍</span>
-      <strong>Your Heart</strong>
+      <strong>Your Beautiful Heart</strong>
     </div>
 
     <div class="love-item reveal">
@@ -851,111 +747,105 @@ footer .footer-script {
     </div>
 
     <div class="love-item reveal">
-      <span>🌸</span>
+      <span>🌹</span>
       <strong>Your Kindness</strong>
     </div>
 
     <div class="love-item reveal">
       <span>❤️</span>
-      <strong>Your Everything</strong>
+      <strong>Everything About You</strong>
     </div>
 
   </div>
 
   <p class="love-line reveal">
-    I love you, Ruqayya...<br>
-    More than words can explain. ❤️
+    I didn't just find someone to love...<br>
+    I found someone my heart wants to cherish. ❤️
   </p>
 
 </section>
 
-<!-- LOVE LETTER -->
+<!-- A PRAYER FOR HER -->
 
 <section>
 
   <div class="heading reveal">
-    <small>A MESSAGE FROM MY HEART</small>
-    <h2>A Letter For You</h2>
+    <small>A LITTLE PRAYER</small>
+    <h2>My Prayer For Us 🤲</h2>
   </div>
 
-  <div class="letter reveal">
+  <div class="message-card reveal" style="text-align:center;">
 
-    <h3>My Dearest Ruqayya,</h3>
+    <h3>May Allah Bless Us</h3>
 
     <p>
-      Sometimes I wonder how one person can make such
-      a beautiful difference in another person's life.
-      Then I think of you, and I understand.
+      Ya Allah, thank You for bringing this beautiful
+      person into my life.
     </p>
 
     <p>
-      I may not have the perfect words, and I may not
-      always know how to express everything I feel,
-      but one thing I know is that you are genuinely
-      special to me.
+      May You protect Ummuhani, fill her days with happiness,
+      grant her success, answer her prayers and keep her
+      heart peaceful.
     </p>
 
     <p>
-      I pray that Allah guides us, blesses our intentions,
-      protects our hearts and makes whatever is good
-      for us easy.
+      Guide us towards what is good, help us understand
+      each other, and let our relationship be filled
+      with kindness, patience, honesty and respect.
     </p>
 
     <p>
-      I don't promise to be perfect.
-      I promise to keep learning, respecting you,
-      appreciating you and treating your heart with care.
+      Ameen. ❤️
     </p>
-
-    <p>
-      You are a beautiful chapter in my life,
-      and I hope we create many more beautiful memories together.
-    </p>
-
-    <div class="sign">
-      With all my love, ❤️
-    </div>
 
   </div>
 
 </section>
 
-<!-- THE BIG QUESTION -->
+<!-- THE QUESTION -->
 
 <section>
 
   <div class="proposal" id="proposal">
 
     <p class="question">
-      A QUESTION FROM MY HEART ❤️
+      ONE QUESTION, FROM THE DEEPEST PART OF MY HEART
     </p>
 
     <h2>
-      Ruqayya,<br>
-      Will You Love Me?
+      Ummuhani,<br>
+      Will You Love Me Forever? ❤️
     </h2>
 
     <p>
-      I have something special to ask you.
-      Would you allow me to love you, care for you,
-      appreciate you and make beautiful memories with you?
+      You are already so deep in my heart.
+      I want to keep loving you, caring for you,
+      making you smile and creating beautiful
+      memories together.
 
       <br><br>
 
-      I don't promise to be perfect, but I promise
-      to respect you, value you and always treat
-      your heart with care.
+      I don't promise to be perfect,
+      but I promise to keep trying,
+      to respect you, value you and never take
+      your love for granted.
+
+      <br><br>
+
+      So, my beautiful Ummuhani,
+      will you keep choosing me too?
     </p>
 
     <div class="buttons">
 
       <a
         id="yesBtn"
-        href="https://wa.me/2349027901097?text=Yes%20%F0%9F%A5%B9%E2%9D%A4%EF%B8%8F%20I%20will%20love%20you.%20You%20have%20made%20me%20so%20happy!"
+        href="https://wa.me/2349027901097?text=Yes%20my%20love%20%F0%9F%A5%B9%E2%9D%A4%EF%B8%8F%20I%20will%20keep%20choosing%20you.%20I%20love%20you%20too!"
         target="_blank"
         rel="noopener noreferrer"
       >
-        Yes, I Will ❤️
+        Yes, My Love ❤️
       </a>
 
       <button id="noBtn" type="button">
@@ -964,8 +854,25 @@ footer .footer-script {
 
     </div>
 
+    <div id="result">
+      Alhamdulillah! 🥹❤️
+
+      <br><br>
+
+      You have made my heart smile, Ummuhani.
+
+      <br><br>
+
+      I hope we keep making beautiful memories
+      and giving each other reasons to smile.
+
+      <br><br>
+
+      You are precious to me. ❤️
+    </div>
+
     <p style="margin-top:25px;font-size:13px;">
-      Whatever your answer, you deserve respect and happiness. 🤍
+      No matter what, your happiness and feelings matter. 🤍
     </p>
 
   </div>
@@ -977,14 +884,17 @@ footer .footer-script {
 <footer>
 
   <div class="footer-script">
-    Made with love ❤️
+    Forever in my heart, Ummuhani ❤️
   </div>
 
   <p>
-    Every word, every feeling, every heartbeat — for Ruqayya.
+    Started on 1st December 2026.<br>
+    A beautiful beginning, and a heart full of love.
   </p>
 
-  <p>© 2026 | A little piece of my heart.</p>
+  <p style="margin-top:15px;">
+    Made with love, just for you.
+  </p>
 
 </footer>
 
@@ -998,7 +908,7 @@ const reduceMotion = window.matchMedia(
   '(prefers-reduced-motion: reduce)'
 ).matches;
 
-function createHeart(symbols = ['❤️','💕','💗','♡']) {
+function createHeart() {
 
   if (reduceMotion) return;
 
@@ -1007,7 +917,9 @@ function createHeart(symbols = ['❤️','💕','💗','♡']) {
   heart.className = 'heart';
 
   heart.textContent =
-    symbols[Math.floor(Math.random() * symbols.length)];
+    ['❤️','💕','💗','💖','♡'][
+      Math.floor(Math.random() * 5)
+    ];
 
   heart.style.left = Math.random() * 100 + '%';
 
@@ -1023,11 +935,11 @@ function createHeart(symbols = ['❤️','💕','💗','♡']) {
 }
 
 if (!reduceMotion) {
-  setInterval(() => createHeart(), 850);
+  setInterval(createHeart, 800);
 }
 
 
-// SCROLL REVEAL ANIMATION
+// SCROLL REVEAL
 
 const observer = new IntersectionObserver(entries => {
 
@@ -1043,7 +955,7 @@ const observer = new IntersectionObserver(entries => {
 
   });
 
-}, { threshold: 0.12 });
+}, {threshold:0.12});
 
 document.querySelectorAll('.reveal').forEach(el => {
   observer.observe(el);
@@ -1062,22 +974,49 @@ function runAway() {
     buttons.clientWidth - noBtn.offsetWidth
   );
 
-  const maxY = 48;
-
   noBtn.style.position = 'absolute';
 
-  noBtn.style.left = Math.random() * maxX + 'px';
+  noBtn.style.left =
+    Math.random() * maxX + 'px';
 
-  noBtn.style.top = Math.random() * maxY + 'px';
-
+  noBtn.style.top =
+    Math.random() * 45 + 'px';
 }
 
-noBtn.addEventListener('mouseenter', runAway);
-noBtn.addEventListener('click', runAway);
+noBtn.addEventListener('mouseenter',runAway);
+noBtn.addEventListener('click',runAway);
 
 
-// YES BUTTON OPENS WHATSAPP
-// The WhatsApp link is already connected above.
+// ROMANTIC CELEBRATION
+
+const yesBtn = document.getElementById('yesBtn');
+
+yesBtn.addEventListener('click', () => {
+
+  // WhatsApp opens through the link.
+  // Celebrate on the website too.
+
+  for (let i = 0; i < 35; i++) {
+
+    const heart = document.createElement('span');
+
+    heart.className = 'heart';
+
+    heart.textContent =
+      ['❤️','😘','✨','💕'][
+        Math.floor(Math.random() * 4)
+      ];
+
+    heart.style.left = Math.random() * 100 + '%';
+    heart.style.fontSize = '25px';
+    heart.style.animationDuration = '4s';
+
+    hearts.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 4500);
+  }
+
+});
 
 </script>
 
