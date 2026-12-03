@@ -134,6 +134,26 @@
     }
 
     /* GENERAL SECTIONS */
+    .music-button {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    z-index: 1000;
+    background: linear-gradient(135deg, #ff79a6, #e52e70);
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(229, 46, 112, .3);
+    transition: .3s;
+}
+
+.music-button:hover {
+    transform: translateY(-4px);
+}
 
     section {
       padding: 100px 20px;
@@ -526,6 +546,11 @@
 </head>
 
 <body>
+  <!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop preload="auto">
+    <source src="audio/love-song.mp3" type="audio/mpeg">
+    Your browser does not support audio playback.
+</audio>
 
   <!-- HERO SECTION -->
   <header class="hero">
@@ -541,7 +566,10 @@
         someone special. Someone whose presence makes life
         more beautiful. This little world is just for you, Babe.
       </p>
-
+<!-- MUSIC CONTROL -->
+<button id="musicButton" class="music-button" aria-label="Play background music">
+    🎵 Play Music
+</button>
       <div class="date-tag">
         Our Beginning — 1st December ❤️
       </div>
@@ -874,7 +902,31 @@
     revealElements.forEach(element => {
       revealObserver.observe(element);
     });
+// BACKGROUND MUSIC CONTROL
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicButton = document.getElementById("musicButton");
 
+backgroundMusic.volume = 0.4;
+
+musicButton.addEventListener("click", async () => {
+    try {
+        if (backgroundMusic.paused) {
+            await backgroundMusic.play();
+            musicButton.innerHTML = "⏸ Pause Music";
+            musicButton.setAttribute("aria-label", "Pause background music");
+        } else {
+            backgroundMusic.pause();
+            musicButton.innerHTML = "🎵 Play Music";
+            musicButton.setAttribute("aria-label", "Play background music");
+        }
+    } catch (error) {
+        musicButton.textContent = "Music unavailable";
+    }
+});
+
+backgroundMusic.addEventListener("ended", () => {
+    musicButton.innerHTML = "🎵 Play Music";
+});
     // Floating hearts
     function createHeart() {
       const heart = document.createElement("div");
